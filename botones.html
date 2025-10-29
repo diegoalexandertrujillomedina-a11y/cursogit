@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="cuadrototal">
+
+    <div class="linea1">
+
+        <div id='caja1' class="bloque1"> 1</div>
+        <div id='caja2' class="bloque2"> 2</div>
+
+    </div>
+
+    <div class="linea2">
+
+        <div id='caja4' class="bloque4"> 4</div>
+        <div id='caja3' class="bloque3"> 3</div>
+
+    </div>
+
+    <button style="margin-top: 20px;" onclick='Cambiarestilo()'>Cambiar color</button>
+
+    </div>
+
+</body>
+
+<style>
+
+    
+
+    .cuadrototal {
+
+        margin-left: 41%;
+        margin-top: 17%;
+
+    }
+
+    button {
+
+        background-color: navy;
+        border-radius: 10px;
+        margin-left: 50px;
+        color: aliceblue;
+
+    }
+    .linea1 {
+
+        display: flex;
+
+    }
+
+    .linea2 {
+
+        display: flex;
+
+    }
+
+    .bloque1 {
+        width: 100px;
+        height: 100px;
+        background-color: crimson;
+        text-align: center;
+        border: 5px solid black;
+    
+    }
+
+    .bloque2 {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        text-align: center;
+        border: 5px solid black;
+            
+    }
+
+    .bloque3 {
+        width: 100px;
+        height: 100px;
+        background-color: darkgreen;
+        text-align: center;  
+        border: 5px solid black;   
+        
+     
+    }
+
+    .bloque4 {
+        width: 100px;
+        height: 100px;
+        background-color: gold;
+        text-align: center; 
+        border: 5px solid black;
+        
+        
+    }
+</style>
+
+<script>
+
+    const caja1 = document.getElementById('caja1');
+    const caja2 = document.getElementById('caja2');
+    const caja3 = document.getElementById('caja3');
+    const caja4 = document.getElementById('caja4');
+
+    function Cambiarestilo() {
+
+        const color1 = getComputedStyle(caja1).backgroundColor;
+        const color2 = getComputedStyle(caja2).backgroundColor;
+        const color3 = getComputedStyle(caja3).backgroundColor;
+        const color4 = getComputedStyle(caja4).backgroundColor;
+
+        caja1.style.backgroundColor = color4;
+        caja2.style.backgroundColor = color1;
+        caja3.style.backgroundColor = color2;
+        caja4.style.backgroundColor = color3;
+
+        const t1 = caja1.textContent;
+        const t2 = caja2.textContent;
+        const t3 = caja3.textContent;
+        const t4 = caja4.textContent;
+
+        caja1.textContent = t4;
+        caja2.textContent = t1;
+        caja3.textContent = t2;
+        caja4.textContent = t3;
+    }
+
+</script>
+
+</html>
